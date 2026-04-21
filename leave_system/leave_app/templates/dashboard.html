@@ -1,0 +1,8 @@
+<h2>Dashboard</h2>
+<a href="/apply/">Apply Leave</a>
+<a href="/logout/">Logout</a>
+
+<h3>Your Leaves</h3>
+{% for leave in leaves %}
+<p>{{ leave.leave_type }} - {{ leave.status }}</p>
+{% endfor %}
